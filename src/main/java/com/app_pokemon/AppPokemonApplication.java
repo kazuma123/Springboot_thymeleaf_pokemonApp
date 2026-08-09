@@ -10,6 +10,7 @@ public class AppPokemonApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(AppPokemonApplication.class, args);
+		system.out.println("Aplicación de Pokémon iniciada correctamente.");
 	}
 
 	@Bean
